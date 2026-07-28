@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>공무원 인사교류 활성화 및 채용제도 개선 개정안 입법예고</title>
+    <style>
+        :root {
+            --primary-color: #1e3a8a;
+            --primary-light: #eff6ff;
+            --secondary-color: #0d9488;
+            --secondary-light: #f0fdf4;
+            --text-main: #1f2937;
+            --text-muted: #4b5563;
+            --bg-page: #f8fafc;
+            --bg-card: #ffffff;
+            --border-color: #e2e8f0;
+            --quote-bg: #f1f5f9;
+            --accent-gold: #d97706;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: var(--bg-page);
+            color: var(--text-main);
+            line-height: 1.7;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+            background: var(--bg-card);
+            padding: 48px;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            border: 1px solid var(--border-color);
+        }
+
+        header {
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 24px;
+            margin-bottom: 32px;
+        }
+
+        .category-tag {
+            display: inline-block;
+            background-color: var(--primary-light);
+            color: var(--primary-color);
+            font-weight: 700;
+            font-size: 0.9rem;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-bottom: 12px;
+        }
+
+        h1 {
+            font-size: 1.85rem;
+            color: #0f172a;
+            line-height: 1.35;
+            letter-spacing: -0.02em;
+            margin-bottom: 16px;
+            word-break: keep-all;
+        }
+
+        .meta-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            background-color: #f8fafc;
+            padding: 12px 16px;
+            border-radius: 8px;
+        }
+
+        .meta-info span strong {
+            color: var(--text-main);
+        }
+
+        .section-card {
+            background: #ffffff;
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 28px;
+            margin-bottom: 28px;
+            transition: border-color 0.2s;
+        }
+
+        .section-card:hover {
+            border-color: #cbd5e1;
+        }
+
+        .section-title {
+            display: flex;
+            align-items: center;
+            font-size: 1.35rem;
+            color: var(--primary-color);
+            margin-bottom: 18px;
+            padding-bottom: 10px;
+            border-bottom: 2px dashed #e2e8f0;
+        }
+
+        .section-title.recruitment {
+            color: var(--secondary-color);
+        }
+
+        .section-title .badge {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            width: 28px;
+            height: 28px;
+            background-color: var(--primary-color);
+            color: white;
+            border-radius: 50%;
+            font-size: 0.9rem;
+            margin-right: 10px;
+        }
+
+        .section-title.recruitment .badge {
+            background-color: var(--secondary-color);
+        }
+
+        ul.content-list {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        ul.content-list > li {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 14px;
+            font-size: 1rem;
+            color: var(--text-main);
+        }
+
+        ul.content-list > li:last-child {
+            margin-bottom: 0;
+        }
+
+        ul.content-list > li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: var(--primary-color);
+            font-weight: bold;
+            font-size: 1.2rem;
+            line-height: 1;
+            top: 2px;
+        }
+
+        .section-card.recruitment-card ul.content-list > li::before {
+            color: var(--secondary-color);
+        }
+
+        ul.content-list strong {
+            color: #0f172a;
+        }
+
+        blockquote.minister-quote {
+            background-color: var(--quote-bg);
+            border-left: 5px solid var(--primary-color);
+            padding: 20px 24px;
+            margin: 32px 0;
+            border-radius: 0 12px 12px 0;
+            position: relative;
+        }
+
+        blockquote.minister-quote p {
+            font-size: 1.05rem;
+            font-style: italic;
+            color: #334155;
+            line-height: 1.7;
+            margin-bottom: 10px;
+            word-break: keep-all;
+        }
+
+        blockquote.minister-quote cite {
+            display: block;
+            font-style: normal;
+            font-weight: 700;
+            font-size: 0.95rem;
+            color: var(--primary-color);
+            text-align: right;
+        }
+
+        .schedule-box {
+            background-color: #fffbeb;
+            border: 1px solid #fef3c7;
+            border-left: 4px solid var(--accent-gold);
+            padding: 16px 20px;
+            border-radius: 8px;
+            margin-bottom: 28px;
+            font-size: 0.95rem;
+        }
+
+        .schedule-box h3 {
+            color: var(--accent-gold);
+            font-size: 1rem;
+            margin-bottom: 6px;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-color);
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        @media (max-width: 640px) {
+            .container {
+                padding: 24px;
+            }
+            h1 {
+                font-size: 1.45rem;
+            }
+            .meta-info {
+                flex-direction: column;
+                gap: 6px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <span class="category-tag">행정안전부 보도자료</span>
+        <h1>공무원 인사교류 활성화 및 채용제도 개선 입법예고</h1>
+        <div class="meta-info">
+            <span><strong>발행부서:</strong> 행정안전부 지방인사제도과</span>
+            <span><strong>입법예고 기간:</strong> 2026. 5. 11.(월) ~ 6. 10.(화)</span>
+            <span><strong>담당자:</strong> 김정민 (044-205-3347)</span>
+        </div>
+    </header>
+
+    <main>
+        <!-- 섹션 1: 인사 인센티브 -->
+        <section class="section-card">
+            <h2 class="section-title">
+                <span class="badge">1</span> 인사 인센티브 (파격적인 승진·평가 보상)
+            </h2>
+            <ul class="content-list">
+                <li>
+                    <strong>승진 소요 연수 단축:</strong> 핵심 인사교류 직위 또는 민간기업 전담공무원으로 근무할 경우, 해당 직위 교류 기간의 절반을 최대 1년 범위 내에서 승진 소요 연수에서 감면합니다.
+                </li>
+                <li>
+                    <strong>특별승진 기회 부여:</strong> 해당 직위에서 1년 이상 근무하며 우수한 성과를 낸 공무원에게는 특별승진의 기회를 부여합니다.
+                </li>
+                <li>
+                    <strong>대우공무원 혜택 확대:</strong> 기존 인사교류자에게만 적용되던 '대우공무원 산정 시 교류 기간 경력 100% 단축' 혜택을 민간기업 전담공무원에게도 동일하게 확대 적용합니다.
+                </li>
+                <li>
+                    <strong>평가 및 성과급 보장:</strong> 일반 공무원과 평정 단위를 분리하여 근무성적평정 최소 '우' 등급, 성과급 최소 'A' 등급을 의무 보장하며, 최상위 등급 우수 성과자에게는 특별성과가산금 지급 근거를 마련합니다.
+                </li>
+            </ul>
+        </section>
+
+        <!-- 섹션 2: 채용제도 개선 -->
+        <section class="section-card recruitment-card">
+            <h2 class="section-title recruitment">
+                <span class="badge">2</span> 채용제도 개선 (수험생 부담 완화 & 우수 인재 채용)
+            </h2>
+            <ul class="content-list">
+                <li>
+                    <strong>8급 한국사 과목 대체:</strong> 수험생 부담 완화 및 채용시험 간 호환성을 높이기 위해 2027년부터 8급 공채 한국사 과목을 9급과 동일하게 '한국사능력검정시험(3급 이상)'으로 대체합니다.
+                </li>
+                <li>
+                    <strong>경력 단축 및 직급 확대:</strong> 특정 분야 경력경쟁채용(경채)의 필요 경력을 1년 범위 내에서 단축할 수 있도록 개선하고, 우수 인재 추천채용제 대상 직급을 현행 8급 이하에서 7급까지 확대합니다.
+                </li>
+                <li>
+                    <strong>취약 청년 공직 진출 지원:</strong> 9급 공채 저소득층 구분모집 대상에 '자립준비청년'과 '보호기간 연장청년'을 신규 추가하며, 기초생활수급자·한부모가족 지원 대상자의 자격 유지 기간 요구 기준을 2년에서 1년으로 완화합니다.
+                </li>
+            </ul>
+        </section>
+
+        <!-- 입법예고 및 시행 일정 -->
+        <div class="schedule-box">
+            <h3>📌 추진 일정 및 의견 제출</h3>
+            <p>2026년 5월 11일부터 6월 10일까지 입법예고 기간 중 행정안전부 누리집 또는 대한민국 전자관보를 통해 의견 제출이 가능하며, 규제심사·법제처 심사를 거쳐 <strong>2026년 하반기 중 공포·시행</strong>될 예정입니다.</p>
+        </div>
+
+        <!-- 윤호중 장관 인용구 -->
+        <blockquote class="minister-quote">
+            <p>"이번 조치는 프로젝트 기반 인사교류를 통해 대규모 국책사업 등에 참여하는 공무원에게 파격적인 인센티브를 부여해 보다 성공적인 사업 추진을 돕기 위한 것입니다. 앞으로도 공직사회의 개방성을 확대하고 활력을 제고할 수 있도록 지방인사제도를 적극적으로 개선해 나가겠습니다."</p>
+            <cite>— 윤호중 행정안전부 장관</cite>
+        </blockquote>
+    </main>
+
+    <footer>
+        <span>출처: 행정안전부 보도자료 (첨부/보도자료_125874.md)</span>
+        <span>대한민국 행정안전부</span>
+    </footer>
+</div>
+
+</body>
+</html>
